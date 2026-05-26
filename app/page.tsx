@@ -52,7 +52,7 @@ export default function Home() {
           <img
             src="/headshot.jpg"
             alt="Megan Darrell"
-            className="w-52 h-56 object-cover rounded-full border border-white/10"
+            className="w-36 h-40 sm:w-52 sm:h-56 object-cover rounded-full border border-white/10"
           />
 
 
@@ -64,11 +64,11 @@ export default function Home() {
               MD–PhD Candidate
             </p>
 
-            <h1 className="text-6xl md:text-7xl font-semibold tracking-tight leading-none mb-6">
+            <h1 className="text-4xl sm:text-6xl md:text-7xl font-semibold tracking-tight leading-none mb-6">
               Megan Darrell
             </h1>
 
-            <p className="text-[18px] leading-6 text-zinc-300 max-w-3xl mb-10">
+            <p className="text-base sm:text-[18px] leading-6 text-zinc-300 max-w-3xl mb-10">
               Investigating neural dynamics of visuospatial attention,
               autism, and EEG biomarkers through computational neuroscience,
               high-density electrophysiology, and multimodal neurophysiology.
@@ -78,7 +78,7 @@ export default function Home() {
 
               <a
                 href="#"
-                className="bg-white text-black px-7 py-3 rounded-full hover:bg-zinc-200 transition"
+                className="bg-white text-black px-4 py-2 sm:px-7 sm:py-3 rounded-full hover:bg-zinc-200 transition"
               >
                 Curriculum Vitae
               </a>
@@ -86,7 +86,7 @@ export default function Home() {
               <a
                 href="https://scholar.google.com/citations?user=sAsGznkAAAAJ&hl=en"
                 target="_blank"
-                className="border border-white/10 px-7 py-3 rounded-full text-zinc-300 hover:border-white/30 hover:text-white transition"
+                className="border border-white/10 px-4 py-2 sm:px-7 sm:py-3 rounded-full text-zinc-300 hover:border-white/30 hover:text-white transition"
               >
                 Google Scholar
               </a>
@@ -94,7 +94,7 @@ export default function Home() {
               <a
                 href="https://www.linkedin.com/in/megan-darrell-922b2617a"
                 target="_blank"
-                className="border border-white/10 px-7 py-3 rounded-full text-zinc-300 hover:border-white/30 hover:text-white transition"
+                className="border border-white/10 px-4 py-2 sm:px-7 sm:py-3 rounded-full text-zinc-300 hover:border-white/30 hover:text-white transition"
               >
                 LinkedIn
               </a>
@@ -224,7 +224,7 @@ export default function Home() {
 
         <div className="border-t border-white/5 pt-16">
 
-          <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight mb-4">
             Research Focus
           </h2>
 
@@ -815,7 +815,7 @@ export default function Home() {
                   Building Future Scientists & Physicians
                 </p>
 
-                <h2 className="text-[62px] md:text-[60px] leading-[0.9] tracking-[-0.06em] font-semibold text-white">
+                <h2 className="text-3xl sm:text-5xl md:text-[60px] leading-[0.9] tracking-[-0.06em] font-semibold text-white">
 
                   TEACHING &
                   <br />
